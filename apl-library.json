@@ -1,20 +1,20 @@
 {
-  "name": "somacore",
-  "package": "somacore",
-  "version": "1.0.0",
-  "title": "مكتبة somacore — مكتبة somacore للغة APL للغة APL",
-  "description": "مكتبة somacore للغة APL. كلمات عربية للغة APL تلف حزمة somacore.",
-  "entry": "somacore_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "somacore"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "somacore"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-somacore"
+ "name": "somacore",
+ "package": "somacore",
+ "version": "1.0.0",
+ "title": "مكتبة somacore للغة APL",
+ "description": "مكتبة somacore للغة APL. كلمات عربية للغة APL تلف حزمة somacore.",
+ "entry": "somacore_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "somacore"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "somacore"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-somacore"
 }
