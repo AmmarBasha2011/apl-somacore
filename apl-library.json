@@ -3,7 +3,7 @@
  "package": "somacore",
  "version": "1.0.0",
  "title": "مكتبة somacore للغة APL",
- "description": "مكتبة somacore للغة APL. كلمات عربية للغة APL تلف حزمة somacore.",
+ "description": "واجهة موحّدة لتخزين بيانات الخلايا بأسماء عربية: المجموعات والاستعلامات.",
  "entry": "somacore_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
